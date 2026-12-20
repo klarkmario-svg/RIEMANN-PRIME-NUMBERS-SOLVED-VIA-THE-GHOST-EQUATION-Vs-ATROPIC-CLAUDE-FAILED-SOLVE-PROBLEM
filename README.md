@@ -1,5 +1,6 @@
 # RIEMANN-PRIME-NUMBERS-SOLVED-VIA-THE-GHOST-EQUATION-Vs-ATROPIC-CLAUDE-FAILED-SOLVE-PROBLEM
 
+THIS ANSWER IS UNDER CONTRUCTION - ONLY TEHE PAPER IS READY - IT CULD CHANGE - COMING SOON= LEAN PROVES
 
 The distinction that organizes everything: verified is what is proven inside the core of Lean 4.14.0 in this package
 (no sorry, no own axiom, no native_decide) — the package executes and checks itself; declared is the author's

@@ -1,51 +1,59 @@
-# RIEMANN-PRIME-NUMBERS-SOLVED-VIA-THE-GHOST-EQUATION-Vs-ATROPIC-CLAUDE-FAILED-SOLVE-PROBLEM
+# pzf_riemann — the Riemann Hypothesis (the master article, with the Ghost Algorithm Ω)
 
-THIS ANSWER IS UNDER CONTRUCTION - ONLY TEHE PAPER IS READY - IT CULD CHANGE - COMING SOON= LEAN PROVES
+Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
+problem package **riemann** (Article 3 of 9). Part of the
+phi-zero-formal test base: every theorem here is proved inside Lean 4 core
+with no `sorry`, no custom axiom, no `native_decide`.
 
-encontrar primos ou criar uma fórmula que os gere não responde ao porquê da estrutura deles — e tanto a Hipótese de Riemann quanto a Conjectura dos Primos Gêmeos exigem provas universais sobre o infinito, não apenas algoritmos de busca.
+**English.** the quantum lines and the Omega sweep against the trial-division oracle (zero errors up to 10^6), the containment cell of every prime, the knight's-move staircase of the gaps, and the Ghost Algorithm Ω as the gigantic prime generator: the 26 meeting sites (F(9677) with 2,023 digits), the exact phase collapse (the tower stabilizes at 103,810 modulo the 10,000th prime from floor 4 on), the Euclid enclosures (111 and 7,503 digits) and the counting bridge Li(10^6) = 78,627.5 with error 129.5.
 
-1. O que a Anthropic (Claude) realmente fez nos Números Primos
+**Português.** as retas quânticas e a varredura Omega contra o oráculo de divisão por tentativa (zero erros até 10^6), a célula de contenção de cada primo, a escada do cavalo dos gaps e o Algoritmo Fantasma Ω como gerador de primos gigantescos: os 26 locais de encontro (F(9677) com 2.023 dígitos), o colapso exato de fase (a torre estabiliza em 103.810 módulo o 10.000º primo desde o andar 4), os recintos de Euclides (111 e 7.503 dígitos) e a ponte de contagem Li(10^6) = 78.627,5 com erro 129,5.
 
-• O rumor vs. a realidade: Não foi "achar uma fórmula mágica para cuspir todos os primos". Em novembro de 2026, o matemático Levent Alpöge (da Anthropic) e o modelo Claude divulgaram uma prova formalizada em Lean (inicialmente com 17 milhões de linhas de código, depois reduzida para 300 mil) tentando demonstrar que todos os zeros não triviais da função zeta de Riemann estão na linha crítica (\(\text{Re}(s) = 1/2\)).
-• Por que isso importa (e por que ainda gera debate): Se todos os zeros estiverem nessa linha, significa que a distribuição dos números primos obedece a uma "música" perfeitamente equilibrada, sem desvios caóticos até o infinito. O problema é que a IA usou truques técnicos gigantescos (adaptações do método de Stepanov e theta lifts) que o computador valida passo a passo, mas que nenhum ser humano conseguiu ler e compreender completamente até agora.
+## Modules (6)
 
-2. Por que apenas "achar" primos não resolve a matemática
+- `GhostRing`
+- `PhiZero`
+- `TwinPrimes`
+- `Omega`
+- `OmegaPrimes`
+- `RiemannGhost`
 
-• O infinito não pode ser testado um por um: Já existem fórmulas exatas (como a Fórmula de Willans ou peneiras computacionais) que geram qualquer número primo que você pedir. Mas elas são lentas e apenas calculam casos finitos.
-• O que a matemática busca: Ela quer uma garantia lógica absoluta para todos os números até o infinito — a razão estrutural pela qual os primos se comportam assim, mesmo em regiões gigantescas onde nenhum computador jamais chegará.
+## What this package claims (full table in CLAIMS.md)
 
-3. O que difere Riemann dos Primos Gêmeos?
+| File | Claim | Statute |
+|---|---|---|
+| `Omega.lean` | the two line laws: primes never leave; composites leave once | verified |
+| `Omega.lean` | `omega_30` and the sweep windows 25/168/1229 | verified (decide + #eval) |
+| `OmegaPrimes.lean` | the 12 arms: shadow ⟨x·F(n−1), x·F(n)⟩ and norm x²·(−1)ⁿ | verified |
+| `OmegaPrimes.lean` | the closure S(M) = x(F(M+2)−1)Φ + x(F(M+1)−1), exact | verified |
+| `OmegaPrimes.lean` | the arm statute: b_n = x·F(n) prime (n ≥ 3) only in the unit arm | verified |
+| `OmegaPrimes.lean` | the 26 meeting sites; F(n) prime at n ≤ 29 decided; digit counts re-executed | verified / registered |
+| `OmegaPrimes.lean` | the Lucas ±1 residues on F(19), F(31), F(37) and the false converse | verified |
+| `OmegaPrimes.lean` | the exact phase collapse: 10↑↑h mod 104729 = 103810 from floor 4 | verified |
+| `OmegaPrimes.lean` | the Euclid enclosures: 1103 (level 1, 111 digits) and 11 (total, 7,503 digits) | verified |
+| `OmegaPrimes.lean` | the probable primality of F(n) for n ≥ 359 (BPSW in the paper) | registered layer |
+| `RiemannGhost.lean` | π(10^4) = 1229, π(10^5) = 9,592, π(10^6) = 78,498 — zero errors vs the oracle | verified (#eval) |
+| `RiemannGhost.lean` | the knight's-move gaps: 1,2,2,4,2,4,2,4,6,2,6,4; maxima 36 and 72 | verified |
+| `RiemannGhost.lean` | the containment cell: p² < p²+1 < p²+p for every prime | verified |
+| `RiemannGhost.lean` | the counting bridge: Li(10^6) = 78,627.5, error 129.5 | registered (float) / exact shadow verified |
+| `RiemannGhost.lean` | the identification with the zeros of ζ (the ghost as distributor) | author's structural reading |
+| `RiemannGhost.lean` | the classical Riemann Hypothesis | open in the statute |
 
-Embora ambos tratem da distribuição dos números primos, eles fazem perguntas diferentes sobre essa estrutura:
+## Test it
 
-Critério	Hipótese de Riemann	Conjectura dos Primos Gêmeos
-A pergunta central	Qual é o erro máximo na contagem média de primos até um número \(x\)?	Existem infinitos pares de primos separados por apenas 2 unidades (como 11 e 13, 17 e 19, 29 e 31)?
-O que se busca	Provar que a distribuição global dos primos é regular e controlada (sem grandes aglomerações ou vazios inesperados).	Provar que, por mais longe que você vá na reta numérica, os primos nunca param de aparecer em duplas coladas.
-Relação entre eles	Mesmo que a Hipótese de Riemann seja 100% verdadeira, ela não prova automaticamente os Primos Gêmeos.	Os Primos Gêmeos exigem entender o comportamento local (a distância exata entre dois vizinhos), algo que a visão global de Riemann não captura sozinha.
+```bash
+./run_verify.sh
+```
 
-3. O que difere Riemann dos Primos Gêmeos?Exportar para as Planilhas
-Em resumo: achar primos é trabalho de calculadora; provar Riemann (equilíbrio global) ou Primos Gêmeos (proximidade infinita) é descobrir as leis invisíveis que impedem o universo dos números de colapsar no caos.
+Seven checks, one verdict, exit 0 only if everything passes — release
+integrity (MANIFEST.sha256, tamper-evident), fresh build with **no
+"declaration uses sorry/admit" warning**, source guard, axiom audit
+(27 axiom-free / 22 standard-only), the 15 compiled
+batteries diffed byte-for-byte, the harnesses re-checking 23
+axiom footprints, and a sha256 before/after proving the test does not
+alter the package. Logs: `PHI_SAVE_DIR=<dir> ./run_verify.sh`.
+Test only in a fresh folder containing exactly this zip's files.
 
-The distinction that organizes everything: verified is what is proven inside the core of Lean 4.14.0 in this package
-(no sorry, no own axiom, no native_decide) — the package executes and checks itself; declared is the author's
-structural reading, carried as a bridge (def : Prop) with the verified cores as audit anchors; registered is the
-numerical layer of the paper (floats, BPSW, benches), cited and re-executed where the kernel decides.
-To this picture add the difference between computing and understanding, which crosses the episodes the author
-reports. In Riemann: AIs and algorithms test trillions of zeros on the critical line and fit approximate formulas to
-locate primes, but Riemann's question is the structural reason linking the distribution of primes to the zeros of zeta
-— a deep connection between arithmetic and complex analysis that remains intact.
-Finding a numerical answer or a technical shortcut is not the same as explaining the why of the mathematics.
-The AI answers are not fully closed for reasons this report details in each package. First: what the AIs verify is the
-executable layer of the registered theory — the model laws, the identities, the batteries — not the classical theorems
-in their problem formulations (Cubitt–Pérez-García–Wolf for the spectral gap, Wightman in R⁴ for Yang–Mills,
-the critical line for Riemann); the bridge between the executable layer and the classical statement is declared
-reading, not theorem. Second: the reported episodes (the mass in the gap proven by the AI without understanding
-the opening of the ghost equation; the comparison with raw computation) show that the AIs deliver the theorems of
-the model and stop before the step the problem asks. Third: whole layers depend on registration — probable
-primality (BPSW) of the large F(n), floating-point benches, calibrated constants (ΛQCD) — which Lean decides
-only in the exact integer shadows. Fourth: the classical statute remains open by definition — the seven Clay
-problems were not closed by this program, and each package carries that openness with honesty.
-What closes, therefore, is the executable layer: every claim marked «verified» in the tables of this report is
-re-executable by any reader with one command (./run_verify.sh), with tamper-proof integrity
-(MANIFEST.sha256), axiom audit and compiled batteries confronted byte by byte. It is this certificate — not a
-claim of classical closure — that the packages deliver.
+Statute: the verified/declared/registered reading of every item is in
+CLAIMS.md; the classical problem stays open in the statute — this package
+delivers the executable face of the author's registered theory.

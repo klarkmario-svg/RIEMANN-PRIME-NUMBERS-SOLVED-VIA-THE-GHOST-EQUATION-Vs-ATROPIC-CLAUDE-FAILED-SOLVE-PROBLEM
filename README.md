@@ -14,29 +14,20 @@ with no `sorry`, no custom axiom, no `native_decide`.
 .
                                          WHY ATROPIC-CLAUDE-FAILED-SOLVE-PROBLEM?
 
-encontrar primos ou criar uma fórmula que os gere não responde ao porquê da estrutura deles — e tanto a Hipótese de Riemann quanto a Conjectura dos Primos Gêmeos exigem provas universais sobre o infinito, não apenas algoritmos de busca.
+Finding prims s ​​or creating a formula that does not respond to the reason why it gives the structure of them — and both the Riemann Hypothesis and the Gêmean Cousin Conjecture demand universal proofs over the infinite, not just search algorithms.
 
-1. O que a Anthropic (Claude) realmente fez nos Números Primos
+Or that Anthropic (Claude) really fez us Prime Numbers
+• Or rumor vs. The reality: It was not "a magic formula to find out all the cousins." In November 2026, the mathematician Levent Alpöge (from Anthropic) and the model Claude will divulge a test formalized in Lean (initially with 17 thousand lines of code, later reduced to 300 thousand) trying to demonstrate that all the zeros are not triviais of Riemann's zeta function is in the critical line ((\text{Re}(s) = 1/2)). • Why does this matter (and why is there still debate): If all the zeros are on the same line, it means that the distribution of two prime numbers obeys a perfectly balanced "music", without chaotic deviations at all or infinity. The problem is that AI uses gigantic technical tricks (adaptations of Stepanov's method and theta lifts) that the computer validates step by step, but only a human being can fully read and understand it now.
 
-• O rumor vs. a realidade: Não foi "achar uma fórmula mágica para cuspir todos os primos". Em novembro de 2026, o matemático Levent Alpöge (da Anthropic) e o modelo Claude divulgaram uma prova formalizada em Lean (inicialmente com 17 milhões de linhas de código, depois reduzida para 300 mil) tentando demonstrar que todos os zeros não triviais da função zeta de Riemann estão na linha crítica (\(\text{Re}(s) = 1/2\)).
-• Por que isso importa (e por que ainda gera debate): Se todos os zeros estiverem nessa linha, significa que a distribuição dos números primos obedece a uma "música" perfeitamente equilibrada, sem desvios caóticos até o infinito. O problema é que a IA usou truques técnicos gigantescos (adaptações do método de Stepanov e theta lifts) que o computador valida passo a passo, mas que nenhum ser humano conseguiu ler e compreender completamente até agora.
+Because just "charting" primes doesn't solve mathematics
+• The infinite cannot be tested one by one: there are no exact formulas (such as the Willans formula or computational penises) that generate any prime number that you ask for. But they are slow and barely calculate finite cases. • Or that mathematics seeks: It wants an absolute logical guarantee for all numbers at the same time or infinity — the structural reason why the primes behave the same, even in gigantic regions where no computer will ever work.
 
-2. Por que apenas "achar" primos não resolve a matemática
+What makes Riemann different from two Gêmeos Cousins?
+Since both treat the distribution of two prime numbers, we ask different questions about that structure:
 
-• O infinito não pode ser testado um por um: Já existem fórmulas exatas (como a Fórmula de Willans ou peneiras computacionais) que geram qualquer número primo que você pedir. Mas elas são lentas e apenas calculam casos finitos.
-• O que a matemática busca: Ela quer uma garantia lógica absoluta para todos os números até o infinito — a razão estrutural pela qual os primos se comportam assim, mesmo em regiões gigantescas onde nenhum computador jamais chegará.
+Riemann Hypothesis Criterion Gêmean Prime Conjecture A central question: What is the maximum error in the average contagem of primes to a number (x)? Are there infinite pairs of primes separated by just 2 units (such as 11 and 13, 17 and 19, 29 and 31)? What is sought is to prove that the global distribution of two cousins ​​is regular and controlled (without large agglomerations or unexpected gaps). Prove that, no matter how long you are in the numerical challenge, the cousins ​​never stop appearing in paired pairs. Relation between them Even though the Riemann Hypothesis is 100% true, it does not automatically prove the Gêmeos Cousins. The Gêmeos Cousins ​​require understanding of local behavior (at an exact distance between two vizinhos), something that Riemann's global view does not capture sozinha.
 
-3. O que difere Riemann dos Primos Gêmeos?
-
-Embora ambos tratem da distribuição dos números primos, eles fazem perguntas diferentes sobre essa estrutura:
-
-Critério	Hipótese de Riemann	Conjectura dos Primos Gêmeos
-A pergunta central	Qual é o erro máximo na contagem média de primos até um número \(x\)?	Existem infinitos pares de primos separados por apenas 2 unidades (como 11 e 13, 17 e 19, 29 e 31)?
-O que se busca	Provar que a distribuição global dos primos é regular e controlada (sem grandes aglomerações ou vazios inesperados).	Provar que, por mais longe que você vá na reta numérica, os primos nunca param de aparecer em duplas coladas.
-Relação entre eles	Mesmo que a Hipótese de Riemann seja 100% verdadeira, ela não prova automaticamente os Primos Gêmeos.	Os Primos Gêmeos exigem entender o comportamento local (a distância exata entre dois vizinhos), algo que a visão global de Riemann não captura sozinha.
-
-3. O que difere Riemann dos Primos Gêmeos?Exportar para as Planilhas
-Em resumo: achar primos é trabalho de calculadora; provar Riemann (equilíbrio global) ou Primos Gêmeos (proximidade infinita) é descobrir as leis invisíveis que impedem o universo dos números de colapsar no caos.
+What is the difference between Riemann and Gêmeos Primes? Export para as Planilhas In summary: achar primes is calculator work; Prove Riemann (global equilibrium) or Gêmeos Primes (infinite proximity) and discover the invisible laws that prevent the universe from collapsing into chaos.
 
 The distinction that organizes everything: verified is what is proven inside the core of Lean 4.14.0 in this package
 (no sorry, no own axiom, no native_decide) — the package executes and checks itself; declared is the author's

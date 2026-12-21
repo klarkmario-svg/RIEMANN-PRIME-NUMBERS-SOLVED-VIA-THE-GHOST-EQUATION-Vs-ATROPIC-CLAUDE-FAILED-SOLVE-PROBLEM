@@ -3,6 +3,8 @@
          # pzf_riemann — the Riemann Hypothesis (the master article, with the Ghost Algorithm Ω)
 
          # RIEMANN-PRIME-NUMBERS-SOLVED-VIA-THE-GHOST-EQUATION-Vs-ATROPIC-CLAUDE-FAILED-SOLVE-PROBLEM
+		  
+!!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION  FOUDATIONS::'Manual__Foundation' DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
 
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
 problem package **riemann** (Article 3 of 9). Part of the

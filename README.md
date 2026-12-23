@@ -11,16 +11,23 @@
                                                                                     ATENTION
 !!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay!!!!!!!!
 
-
- 
- 
-                                                                                    ATENTION
-!!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay!!!!!!!!
-
-
  
 		  
 !!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION FOUDATIONS::'Manual__Foundation' V0,V1 ETC DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
+
+**AUTHOR'S NOTE — OPENING - the ghost equation is the equation of everything-**
+>
+> **The machine IS the equation** (Chapter 8 of *P versus NP*). The machine is also the pipe in Navier–Stokes, and it does not fail as a machine — if it did, the machine would not exist. The equation is also the energy/mass in Yang–Mills; and the pipe does not leak because the equation has velocity: when the pressure rises, the containment velocity of the fluid rises with it. Since the machine is contained in the equation itself, the equation contains in itself the control of the Turing machine.
+>
+> **The equation contains all the primes** in its trail of movements, at points equal to the knight's move — which made it possible to exhibit and trace all the primes, integers, and infinitely many measured sizes: integer twins, fractional ones (0.097, 0.0097, 0.000…97), and the **intersticials** lying between the primes, whose existence Lean will prove (test planned for later). In Yang–Mills it also exhibits and reveals **the trajectory of the mass** — confirming **an infinity inside a finite**. These structures appear in all the papers as an extra note/text.
+>
+> **The equation of everything.** As the equation of everything, it is also the pattern that forms leaves, branches, the shapes of rivers, DNA, galaxies, stars; all of spacetime and all of reality are contained in it — for it carries all contexts in itself. Therefore **each new context is also a solution to the P versus NP problem**; it is why Φ dilutes numbers, equalizes notable products, different terms, and masses that equalize at 1; and why **any mathematical problem can be solved with the ghost equation**.
+>
+> **The mathematical Ouroboros.** It is also why AIs fail at the harder problems: they do not grasp the mathematical Ouroboros — an infinite system containing an infinite system in itself — and they do not accept that in divisions by zero such as 1/0 **no division is occurring**: there is nothing in the denominator, only the integer "one", badly represented. That is the beginning of understanding the infinity contained in the finite system: the mathematical Ouroboros derives extensively from it.
+>
+> THAT'S THE A CANT GO BEYIOND , THAT'S MOTVE TO BLACHOLES, THE DNA,,PLNTS,RIVERS, LOWERS FORMAT, GRWIN,EVLUTION,  THE KEY OF THE UNIVERSE, TE GHOST ETION
+> 
+> THE AUTHOR.
 
 .                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
 

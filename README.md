@@ -29,7 +29,7 @@
 > 
 > THE AUTHOR. 
 
-.                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
+.       
 
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
 problem package **riemann** (Article 3 of 9). Part of the
